@@ -1,4 +1,4 @@
-<h1>✏️ 기획</h1>
+<h1><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">✏️ 기획</h1>
 
 <h1>🗒️ 회의록</h1>
   <details>
