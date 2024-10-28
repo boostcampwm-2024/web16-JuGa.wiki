@@ -1,1 +1,1 @@
-Welcome to the web16-boostproject wiki!
+여기에 기획을 작성하면 됩니다~
