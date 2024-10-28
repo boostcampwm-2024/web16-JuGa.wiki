@@ -1,6 +1,6 @@
-<h3>✏️ 기획</h3>
+<h1>✏️ 기획</h1>
 
-<h3>🗒️ 회의록</h3>
+<h1>🗒️ 회의록</h1>
   <details>
     <summary>1️⃣ 1주차</summary>
     <ul>
@@ -23,13 +23,13 @@
     <summary>6️⃣ 6주차</summary>
   </details>
 
-<h3>❗ 규칙</h3>
+<h1>❗ 규칙</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</li>
   </ul>
 
-<h3>🗓️ 데일리 스크럼</h3>
+<h1>🗓️ 데일리 스크럼</h1>
   <details>
     <summary>1️⃣ 1주차</summary>
   </details>
@@ -49,11 +49,11 @@
     <summary>6️⃣ 6주차</summary>
   </details>
 
-<h3>⚠️ 트러블 슈팅</h3>
+<h1>⚠️ 트러블 슈팅</h1>
 
-<h3>👨🏻‍🏫 멘토링</h3>
+<h1>👨🏻‍🏫 멘토링</h1>
 
-<h3>🤔 개인 회고</h3>
+<h1>🤔 개인 회고</h1>
   <details>
     <summary>1️⃣ 1주차</summary>
   </details>
@@ -73,7 +73,7 @@
     <summary>6️⃣ 6주차</summary>
   </details>
 
-<h3>👨‍👩‍👧‍👦 그룹 회고</h3>
+<h1>👨‍👩‍👧‍👦 그룹 회고</h1>
   <details>
     <summary>1️⃣ 1주차</summary>
   </details>
