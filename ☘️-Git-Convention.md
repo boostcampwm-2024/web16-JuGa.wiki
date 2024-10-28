@@ -1,9 +1,3 @@
-## ☘️ Git Convention
-
-> branch, PR-merge, commit, Issue 관리 등 전체적인 Git 사용 방식에 대해 이야기 나누어봅시다.
-정해진 Git Convention은 정리 후 Convention 페이지에 올라갈 예정입니다.
-> 
-
 ### Commit Convention
 ```bash
 [이모지] [태그 이름]: [설명] (#[issue 번호])
