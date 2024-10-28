@@ -2,25 +2,25 @@
 
 <h1>🗒️ 회의록</h1>
   <details>
-    <summary>1️⃣ 1주차</summary>
+    <summary>1주차</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.28.%5D-%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85">2024.10.28. 킥오프 미팅</li>
     </ul>
   </details>
   <details>
-    <summary>2️⃣ 2주차</summary>
+    <summary>2주차</summary>
   </details>
   <details>
-    <summary>3️⃣ 3주차</summary>
+    <summary>3주차</summary>
   </details>
   <details>
-    <summary>4️⃣ 4주차</summary>
+    <summary>4주차</summary>
   </details>
   <details>
-    <summary>5️⃣ 5주차</summary>
+    <summary>5주차</summary>
   </details>
   <details>
-    <summary>6️⃣ 6주차</summary>
+    <summary>6주차</summary>
   </details>
 
 <h1>❗ 규칙</h1>
@@ -31,22 +31,22 @@
 
 <h1>🗓️ 데일리 스크럼</h1>
   <details>
-    <summary>1️⃣ 1주차</summary>
+    <summary>1주차</summary>
   </details>
   <details>
-    <summary>2️⃣ 2주차</summary>
+    <summary>2주차</summary>
   </details>
   <details>
-    <summary>3️⃣ 3주차</summary>
+    <summary>3주차</summary>
   </details>
   <details>
-    <summary>4️⃣ 4주차</summary>
+    <summary>4주차</summary>
   </details>
   <details>
-    <summary>5️⃣ 5주차</summary>
+    <summary>5주차</summary>
   </details>
   <details>
-    <summary>6️⃣ 6주차</summary>
+    <summary>6주차</summary>
   </details>
 
 <h1>⚠️ 트러블 슈팅</h1>
@@ -55,40 +55,40 @@
 
 <h1>🤔 개인 회고</h1>
   <details>
-    <summary>1️⃣ 1주차</summary>
+    <summary>1주차</summary>
   </details>
   <details>
-    <summary>2️⃣ 2주차</summary>
+    <summary>2주차</summary>
   </details>
   <details>
-    <summary>3️⃣ 3주차</summary>
+    <summary>3주차</summary>
   </details>
   <details>
-    <summary>4️⃣ 4주차</summary>
+    <summary>4주차</summary>
   </details>
   <details>
-    <summary>5️⃣ 5주차</summary>
+    <summary>5주차</summary>
   </details>
   <details>
-    <summary>6️⃣ 6주차</summary>
+    <summary>6주차</summary>
   </details>
 
 <h1>👨‍👩‍👧‍👦 그룹 회고</h1>
   <details>
-    <summary>1️⃣ 1주차</summary>
+    <summary>1주차</summary>
   </details>
   <details>
-    <summary>2️⃣ 2주차</summary>
+    <summary>2주차</summary>
   </details>
   <details>
-    <summary>3️⃣ 3주차</summary>
+    <summary>3주차</summary>
   </details>
   <details>
-    <summary>4️⃣ 4주차</summary>
+    <summary>4주차</summary>
   </details>
   <details>
-    <summary>5️⃣ 5주차</summary>
+    <summary>5주차</summary>
   </details>
   <details>
-    <summary>6️⃣ 6주차</summary>
+    <summary>6주차</summary>
   </details>
