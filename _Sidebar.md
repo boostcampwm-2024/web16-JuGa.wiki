@@ -1,7 +1,9 @@
 <h1>✏️ 기획</h1>
-- <a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">📜 기획서
-- <a href="https://docs.google.com/spreadsheets/d/14Y7-3a4xdTTS6mjxsLEGuVyYd2M0Qm7I3DkDlAYE6yc/edit?gid=211076120#gid=211076120">📑 프로덕트 백로그
-- 🕹️ Feature List
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">📜 기획서</li>
+    <li><a href="https://docs.google.com/spreadsheets/d/14Y7-3a4xdTTS6mjxsLEGuVyYd2M0Qm7I3DkDlAYE6yc/edit?gid=211076120#gid=211076120">📑 프로덕트 백로그</li>
+    <li><a href="">🕹️ Feature List</li>
+  </ul>
 <h1>🗒️ 회의록</h1>
   <details>
     <summary>1주차</summary>
