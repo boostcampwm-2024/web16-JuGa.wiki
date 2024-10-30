@@ -2,7 +2,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">기획서</li>
     <li><a href="https://docs.google.com/spreadsheets/d/14Y7-3a4xdTTS6mjxsLEGuVyYd2M0Qm7I3DkDlAYE6yc/edit?gid=211076120#gid=211076120">프로덕트 백로그</li>
-    <li><a href="">Feature List</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
   </ul>
 <h1>🗒️ 회의록</h1>
   <details>
@@ -30,7 +30,7 @@
 
 <h1>❗ 규칙</h1>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%F0%9F%91%93-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%F0%9F%93%84-%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C">템플릿 모음</li>
   </ul>
