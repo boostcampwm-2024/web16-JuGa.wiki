@@ -10,7 +10,7 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.28.%5D-%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85">2024.10.28. 킥오프 미팅</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.29.%5D-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85">2024.10.29. 기획 미팅</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.10.30.%5D-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85
+      <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.30.%5D-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85
 ">2024.10.30. 기획 미팅</li>
     </ul>
   </details>
