@@ -98,3 +98,6 @@
 - Docker 컨테이너화
 - CI/CD 파이프라인 구축
 - 체계적인 문서화
+
+## 🏛️ 소프트웨어 아키텍처
+![아키텍처](https://github.com/user-attachments/assets/b114f6bd-93a1-4fd9-95f2-60b4e43a8c4e)
