@@ -22,7 +22,9 @@ ex) ✨ feat: 로그인 API 구현 #6
 🔥 | remove | 파일을 삭제하는 작업만 수행한 경우
 
 ### Branch 전략
-(이미지 추가)
+<img width="1620" alt="브랜치전략" src="https://github.com/user-attachments/assets/fbefb0ec-c298-4b1f-8fe3-e9926b930a69">
+
+
 
 
 ### Git Project
