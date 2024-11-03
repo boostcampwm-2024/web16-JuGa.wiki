@@ -63,42 +63,7 @@
 
 <h1>👨🏻‍🏫 멘토링</h1>
 
-<h1>🤔 개인 회고</h1>
-  <details>
-    <summary>1주차</summary>
-  </details>
-  <details>
-    <summary>2주차</summary>
-  </details>
-  <details>
-    <summary>3주차</summary>
-  </details>
-  <details>
-    <summary>4주차</summary>
-  </details>
-  <details>
-    <summary>5주차</summary>
-  </details>
-  <details>
-    <summary>6주차</summary>
-  </details>
-
 <h1>👨‍👩‍👧‍👦 그룹 회고</h1>
-  <details>
-    <summary>1주차</summary>
-  </details>
-  <details>
-    <summary>2주차</summary>
-  </details>
-  <details>
-    <summary>3주차</summary>
-  </details>
-  <details>
-    <summary>4주차</summary>
-  </details>
-  <details>
-    <summary>5주차</summary>
-  </details>
-  <details>
-    <summary>6주차</summary>
-  </details>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
+  </ul>
