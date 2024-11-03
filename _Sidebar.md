@@ -59,6 +59,9 @@
 <h1>⚠️ 트러블 슈팅</h1>
 
 <h1>👨🏻‍🏫 멘토링</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</li>
+  </ul>
 
 <h1>👨‍👩‍👧‍👦 그룹 회고</h1>
   <ul>
