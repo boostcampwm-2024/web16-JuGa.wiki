@@ -41,9 +41,6 @@
 
 <h1>🗓️ 데일리 스크럼</h1>
   <details>
-    <summary>1주차</summary>
-  </details>
-  <details>
     <summary>2주차</summary>
   </details>
   <details>
