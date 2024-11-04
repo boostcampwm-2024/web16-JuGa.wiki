@@ -62,7 +62,13 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</li>
   </ul>
-
+<h1>😲 개별 멘토링</h1>
+  <details>
+    <summary>서산</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B개별-멘토링%5D-2024.11.04-서산">[개별 멘토링] 2024.11.04</li>
+    </ul>
+   </details>
 <h1>👨‍👩‍👧‍👦 그룹 회고</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
