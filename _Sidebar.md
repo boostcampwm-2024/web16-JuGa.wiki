@@ -60,7 +60,12 @@
   </details>
 
 <h1>⚠️ 트러블 슈팅</h1>
-
+  <details>
+    <summary>BE</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Naver-Cloud-Platform-HTTPS-%EB%AC%B4%EC%9D%91%EB%8B%B5-%ED%98%84%EC%83%81">Naver Cloud Platform HTTPS 무응답 현상</li>
+    </ul>
+  </details>
 <h1>👨🏻‍🏫 멘토링</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</li>
