@@ -5,6 +5,7 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
     <li><a href="https://www.figma.com/design/U012lKQooAyClZQ8xAj1WA/JuGa?node-id=0-1&node-type=canvas&t=zcRJtXwQyk7QUiP7-0">Figma Link</li>
     <li><a href="https://www.erdcloud.com/d/yz2jGRjJHmWf95yys">ERD Cloud Link</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">프론트엔드 기술스택</li>
   </ul>
 <h1>🗒️ 회의록</h1>
   <details>
@@ -85,3 +86,6 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
   </ul>
+
+
+
