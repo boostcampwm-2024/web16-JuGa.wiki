@@ -49,6 +49,8 @@
     <summary>2주차</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.05.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.05.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.06.-데일리-스크럼">2024.11.06.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.07.-데일리-스크럼">2024.11.06.</li>
     </ul>
   </details>
   <details>
