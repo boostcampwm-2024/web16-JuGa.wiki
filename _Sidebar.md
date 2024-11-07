@@ -7,6 +7,14 @@
     <li><a href="https://www.erdcloud.com/d/yz2jGRjJHmWf95yys">ERD Cloud Link</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">프론트엔드 기술스택</li>
   </ul>
+
+<h1>❗ 규칙</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%F0%9F%91%93-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%E2%98%98%EF%B8%8F-Git-Convention">깃 컨벤션</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%F0%9F%93%84-%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C">템플릿 모음</li>
+  </ul>
+
 <h1>🗒️ 회의록</h1>
   <details>
     <summary>1주차</summary>
@@ -36,13 +44,6 @@
   <details>
     <summary>6주차</summary>
   </details>
-
-<h1>❗ 규칙</h1>
-  <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%F0%9F%91%93-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%E2%98%98%EF%B8%8F-Git-Convention">깃 컨벤션</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%F0%9F%93%84-%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C">템플릿 모음</li>
-  </ul>
 
 <h1>🗓️ 데일리 스크럼</h1>
   <details>
