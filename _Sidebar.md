@@ -29,7 +29,8 @@
     <summary>2주차</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.11.04.%5D-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2024.11.04. 주간 계획 수립</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BFE%5D-2024.11.06-회의록">[FE] 2024.11.04. 회의록</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-2024.11.05-%ED%9A%8C%EC%9D%98%EB%A1%9D">[BE] 2024.11.05. 회의록</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BFE%5D-2024.11.06-회의록">[FE] 2024.11.06. 회의록</li>
     </ul>
   </details>
   <details>
