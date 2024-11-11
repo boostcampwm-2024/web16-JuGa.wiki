@@ -36,6 +36,9 @@
   </details>
   <details>
     <summary>3주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.11.11.%5D-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2024.11.11. 주간 계획 수립</li>
+    </ul>
   </details>
   <details>
     <summary>4주차</summary>
