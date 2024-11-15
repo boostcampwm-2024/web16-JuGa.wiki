@@ -65,6 +65,7 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.12.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.12.</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.13.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.13.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.14.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.14.</li>
     </ul>
   </details>
   <details>
