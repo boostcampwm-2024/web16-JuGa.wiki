@@ -74,12 +74,27 @@
   </details>
   <details>
     <summary>4주차</summary>
+    <ul>
+      <li><a href="">2024.11.19.</li>
+      <li><a href="">2024.11.20.</li>
+      <li><a href="">2024.11.21.</li>
+    </ul>
   </details>
   <details>
     <summary>5주차</summary>
+    <ul>
+      <li><a href="">2024.11.26.</li>
+      <li><a href="">2024.11.27.</li>
+      <li><a href="">2024.11.28.</li>
+    </ul>
   </details>
   <details>
     <summary>6주차</summary>
+    <ul>
+      <li><a href="">2024.12.03.</li>
+      <li><a href="">2024.12.04.</li>
+      <li><a href="">2024.12.05.</li>
+    </ul>
   </details>
 
 <h1>⚠️ 트러블 슈팅</h1>
@@ -93,6 +108,7 @@
 <h1>👨🏻‍🏫 멘토링</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차 멘토링</li>
   </ul>
 <h1>😲 개별 멘토링</h1>
   <details>
@@ -123,6 +139,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2주차-회고">2주차 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2주차-회고">3주차 회고</li>
   </ul>
 
 
