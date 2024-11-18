@@ -83,6 +83,7 @@
     <summary>BE</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Naver-Cloud-Platform-HTTPS-%EB%AC%B4%EC%9D%91%EB%8B%B5-%ED%98%84%EC%83%81">Naver Cloud Platform HTTPS 무응답 현상</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%99%80-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%90%98%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C">한국투자 Open API와 웹소켓 연결이 되지 않던 문제</li>
     </ul>
   </details>
 <h1>👨🏻‍🏫 멘토링</h1>
