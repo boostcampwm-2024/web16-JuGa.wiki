@@ -103,6 +103,8 @@
   <details>
     <summary>FE</summary>
     <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%B5%ED%86%B5-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EA%B4%80%EB%A6%AC-%E2%80%90-2024.11.11">Outlet을 활용한 공통 레이아웃 관리</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/react-hooks%EA%B0%80-%ED%8A%B9%EC%A0%95-%EC%A1%B0%EA%B1%B4%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%EB%90%98%EB%A9%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-&-useQuery%EC%97%90-query-function-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EA%B0%80-undefined%EC%9D%BC-%EC%88%98%EB%8F%84-%EC%9E%88%EC%9D%84-%EB%95%8C-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EA%B2%B0%ED%95%A0%EA%B9%8C-%E2%80%90-2024.11.18">react hooks가 특정 조건에서 실행되면 안되는 이유 & useQuery에 query function 매개변수가 undefined일 수도 있을 때 어떻게 해결할까</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20">cross‐domain 로컬 환경에서 cookie로 인증 처리하기 with vite proxy</li>
     </ul>
   </details>
