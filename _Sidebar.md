@@ -98,6 +98,14 @@
   </details>
 
 <h1>⚠️ 트러블 슈팅</h1>
+
+
+  <details>
+    <summary>FE</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20">cross‐domain 로컬 환경에서 cookie로 인증 처리하기 with vite proxy</li>
+    </ul>
+  </details>
   <details>
     <summary>BE</summary>
     <ul>
