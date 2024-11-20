@@ -1,21 +1,13 @@
 ## 문제 상황
 
-우리 서비스는 카카오 oAuth로그인을 활용해 인증을 처리한다.
+우리 서비스는 카카오 oAuth로그인을 활용해 인증을 처리한다.   
+oAuth로그인이 성공하면 http only 쿠키를 받아온다. (accessToekn, refreshToken, isReftesh)  
+여기서 쿠키의 도메인은 서버 주소다! ( 예를 들어 `111.111.111.11`)  
+배포환경일 때는 Domain이 같아서 잘 쿠키들이 담기겠지만 로컬에서 테스트할 때는 `localhost` ≠ `111.111.111.11` 라서 쿠키들이 담기지 않는다.  
+httpOnly 옵션을 적용해서 직접 자바스크립트로 쿠키를 꺼내서 담아줄 수도 없다..  
 
-oAuth로그인이 성공하면 http only 쿠키를 받아온다. (accessToekn, refreshToken, isReftesh)
-
-여기서 쿠키의 도메인은 서버 주소다! ( 예를 들어 `111.111.111.11`)
-
-배포환경일 때는 Domain이 같아서 잘 쿠키들이 담기겠지만
-
-로컬에서 테스트할 때는 `localhost` ≠ `111.111.111.11` 라서 쿠키들이 담기지 않는다
-
-httpOnly 옵션을 적용해서 직접 자바스크립트로 쿠키를 꺼내서 담아줄 수도 없다..
-
-가장 간편한 방법은 쿠키에 sameSite옵션에 None으로 설정하는 건데
-
-현재 알파 서버가 `https`가 아닌 `http`라서 안 된다.
-
+가장 간편한 방법은 쿠키에 sameSite옵션에 None으로 설정하는 건데  
+현재 알파 서버가 `https`가 아닌 `http`라서 안 된다.   
 sameSite None은 https에서만 동작한다..!
 
 **왜 HTTP에서 `SameSite=None`이 동작하지 않을까? (gpt 답변)**
