@@ -101,4 +101,5 @@
 - 체계적인 문서화
 
 ## 🏛️ 소프트웨어 아키텍처
-![아키텍처](https://github.com/user-attachments/assets/b114f6bd-93a1-4fd9-95f2-60b4e43a8c4e)
+
+![아키텍처](https://github.com/user-attachments/assets/3394edfe-c302-46da-9dd3-1101bafd5bda)
