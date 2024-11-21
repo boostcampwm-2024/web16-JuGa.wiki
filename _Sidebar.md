@@ -75,9 +75,9 @@
   <details>
     <summary>4주차</summary>
     <ul>
-      <li><a href="">2024.11.19.</li>
-      <li><a href="">2024.11.20.</li>
-      <li><a href="">2024.11.21.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.19.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.19.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.20.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.20.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.21.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.21.</li>
     </ul>
   </details>
   <details>
