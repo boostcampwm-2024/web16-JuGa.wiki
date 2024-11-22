@@ -45,7 +45,7 @@
     <summary>4주차</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.11.18.%5D-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2024.11.18. 주간 계획 수립</li>
-      <li><a href="">그룹 리뷰 & 발표 준비</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%EB%A6%AC%EB%B7%B0-&-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84">그룹 리뷰 & 발표 준비</li>
     </ul>
   </details>
   <details>
