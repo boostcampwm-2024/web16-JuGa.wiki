@@ -111,6 +111,9 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/네비게이션-바-애니메이션">네비게이션 바 애니메이션 구현</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Socket.io">Socket.io 사용방법</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Tanstack-Router에-대하여...">Tanstack Router에 대하여...</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/크롬-&-사파리-Composition">크롬&사파리 Composition 차이</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/useEffect-의존성-배열">useEffect 의존성 배열</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">Intl(Internationalization) API</li>
     </ul>
   </details>
   <details>
