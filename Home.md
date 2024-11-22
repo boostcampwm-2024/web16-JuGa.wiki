@@ -4,7 +4,7 @@
 
 <div align="center">
   <h4>실시간 주식 데이터를 활용해 모의 투자를 경험하고, 친구들과 함께 성장할 수 있는 게임 서비스</h4>
-  <a href="http://juga.kro.kr">배포 주소</a>
+  <a href="https://juga.kro.kr">배포 주소</a>
 </div>
 
 ## 📈 게임 개요
