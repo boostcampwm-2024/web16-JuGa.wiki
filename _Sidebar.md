@@ -82,19 +82,9 @@
   </details>
   <details>
     <summary>5주차</summary>
-    <ul>
-      <li><a href="">2024.11.26.</li>
-      <li><a href="">2024.11.27.</li>
-      <li><a href="">2024.11.28.</li>
-    </ul>
   </details>
   <details>
     <summary>6주차</summary>
-    <ul>
-      <li><a href="">2024.12.03.</li>
-      <li><a href="">2024.12.04.</li>
-      <li><a href="">2024.12.05.</li>
-    </ul>
   </details>
 
 <h1>⚠️ 트러블 슈팅</h1>
@@ -159,6 +149,7 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2주차-회고">2주차 회고</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">3주차 회고</li>
+    <li><a href="">4주차 회고</li>
   </ul>
 
 
