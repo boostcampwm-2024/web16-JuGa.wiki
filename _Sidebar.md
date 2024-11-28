@@ -157,6 +157,13 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.24-%EC%9D%B4%EC%8B%9C%EC%9D%80">[개별 멘토링] 2024.11.24</li>
     </ul>
    </details>
+  <details>
+    <summary>박진명</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.04">[개별 멘토링] 2024.11.04</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.24">[개별 멘토링] 2024.11.24</li>
+    </ul>
+   </details>
 <h1>👨‍👩‍👧‍👦 그룹 회고</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
