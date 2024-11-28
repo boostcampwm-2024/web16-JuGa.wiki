@@ -147,6 +147,7 @@
     <summary>서산</summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B개별-멘토링%5D-2024.11.04-서산">[개별 멘토링] 2024.11.04</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B개별-멘토링%5D-2024.11.24-서산">[개별 멘토링] 2024.11.24</li>
     </ul>
    </details>
     <details>
