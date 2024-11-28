@@ -134,7 +134,6 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.09-%EA%B3%A0%EB%8F%99%EC%9A%B0">[개별 멘토링] 2024.11.09.</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.23-%EA%B3%A0%EB%8F%99%EC%9A%B0">[개별 멘토링] 2024.11.23.</li>
-
     </ul>
   </details>
   <details>
