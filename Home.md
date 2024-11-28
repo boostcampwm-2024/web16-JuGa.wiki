@@ -101,6 +101,5 @@
 - 체계적인 문서화
 
 ## 🏛️ 소프트웨어 아키텍처
-
-![배경 있는 아키텍처](https://github.com/user-attachments/assets/d913106d-6e4d-4e65-b704-9cd2eabedc19)
+<img width="2336" alt="소프트웨어 아키텍처 3 0" src="https://github.com/user-attachments/assets/3f437890-3c52-4fcf-99bb-d75dce3a8907">
 
