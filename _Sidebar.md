@@ -50,6 +50,10 @@
   </details>
   <details>
     <summary>5주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.11.25.%5D-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2024.11.25. 주간 계획 수립</li>
+      <li><a href="">그룹 리뷰 & 발표 준비</li>
+    </ul>
   </details>
   <details>
     <summary>6주차</summary>
@@ -82,6 +86,11 @@
   </details>
   <details>
     <summary>5주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.26.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.26.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.27.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.27.</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2024.11.28.-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024.11.28.</li>
+    </ul>
   </details>
   <details>
     <summary>6주차</summary>
