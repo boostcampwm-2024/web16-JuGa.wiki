@@ -111,7 +111,7 @@
   <details>
     <summary>BE</summary>
     <ul>
-      <li><a href="">테스트용</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">SSE vs Socket.io</li>
     </ul>
   </details>
 
