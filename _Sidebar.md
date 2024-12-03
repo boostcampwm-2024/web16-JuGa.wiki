@@ -10,6 +10,7 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">[BE] SSE vs Socket.io</li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Redis%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90">[BE] Redis를 도입하게 된 계기 </li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-ACG-Rule%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-Secure-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84">[BE] ACG Rule을 활용한 Secure CI CD 파이프라인 구현 </li>
+<li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Nginx-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1%EC%9D%84-%ED%86%B5%ED%95%B4-%ED%95%9C%EA%B5%AD-%ED%88%AC%EC%9E%90-API-%EC%86%8C%EC%BC%93-%EC%A0%9C%ED%95%9C-%EA%B7%B9%EB%B3%B5">[BE] Nginx 로드밸런싱을 통해 한국 투자 API 소켓 제한 극복 </li>
     </ul>
 
 <h1>⚠️ 트러블 슈팅</h1>
