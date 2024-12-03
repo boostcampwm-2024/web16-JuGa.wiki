@@ -96,9 +96,21 @@
     <summary>6주차</summary>
   </details>
 
+<h1>📜 개발 일지</h1>
+  <details>
+    <summary>FE</summary>
+    <ul>
+      <li><a href="">테스트용</li>
+    </ul>
+  </details>
+  <details>
+    <summary>BE</summary>
+    <ul>
+      <li><a href="">테스트용</li>
+    </ul>
+  </details>
+
 <h1>⚠️ 트러블 슈팅</h1>
-
-
   <details>
     <summary>FE</summary>
     <ul>
