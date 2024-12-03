@@ -1,28 +1,28 @@
 <h1>📜 개발 일지</h1>
     <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">프론트엔드 기술스택</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/라이브러리-없이-차트를-직접-구현한-이유">라이브러리 없이 차트 구현 이유</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Canvas-API">Canvas API 사용방법</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/네비게이션-바-애니메이션">네비게이션 바 애니메이션 구현</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Socket.io">Socket.io 사용방법</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Tanstack-Router에-대하여...">Tanstack Router에 대하여...</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">Intl(Internationalization) API</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">SSE vs Socket.io</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">[FE] 프론트엔드 기술스택</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/라이브러리-없이-차트를-직접-구현한-이유">[FE] 라이브러리 없이 차트 구현 이유</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Canvas-API">[FE] Canvas API 사용방법</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/네비게이션-바-애니메이션">[FE] 네비게이션 바 애니메이션 구현</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Socket.io">[FE] Socket.io 사용방법</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Tanstack-Router에-대하여...">[FE] Tanstack Router에 대하여...</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">[FE] Intl(Internationalization) API</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">[BE] SSE vs Socket.io</li>
     </ul>
 
 <h1>⚠️ 트러블 슈팅</h1>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/React%EC%97%90%EC%84%9C%EC%9D%98-DOM-%EC%9A%94%EC%86%8C-%EC%A0%91%EA%B7%BC-(useRef-vs-getElementById)-%E2%80%90-2024.11.07">React에서의 DOM 요소 접근 (useRef vs getElementById)</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%B5%ED%86%B5-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EA%B4%80%EB%A6%AC-%E2%80%90-2024.11.11">Outlet을 활용한 공통 레이아웃 관리</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/react-hooks%EA%B0%80-%ED%8A%B9%EC%A0%95-%EC%A1%B0%EA%B1%B4%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%EB%90%98%EB%A9%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-&-useQuery%EC%97%90-query-function-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EA%B0%80-undefined%EC%9D%BC-%EC%88%98%EB%8F%84-%EC%9E%88%EC%9D%84-%EB%95%8C-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EA%B2%B0%ED%95%A0%EA%B9%8C-%E2%80%90-2024.11.18">react hooks가 특정 조건에서 실행되면 안되는 이유 & useQuery에 query function 매개변수가 undefined일 수도 있을 때 어떻게 해결할까</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20">cross‐domain 로컬 환경에서 cookie로 인증 처리하기 with vite proxy</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/크롬-&-사파리-Composition">크롬&사파리 Composition 차이</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/useEffect-의존성-배열">useEffect 의존성 배열</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Naver-Cloud-Platform-HTTPS-%EB%AC%B4%EC%9D%91%EB%8B%B5-%ED%98%84%EC%83%81">Naver Cloud Platform HTTPS 무응답 현상</li>
-      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%99%80-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%90%98%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C">한국투자 Open API와 웹소켓 연결이 되지 않던 문제</li>
-<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C">한국투자 Open API 웹소켓 연결이 중단되는 문제</li>
-<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C">같은 주식 주문이 동시에 여러 번 체결되는 문제</li>
-<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-Websocket-%EC%84%B8%EC%85%98%EC%9D%84-%EB%91%90-%EA%B0%9C%EC%97%90%EC%84%9C-%ED%95%9C-%EA%B0%9C%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0">한국투자 Open API Websocket 세션을 두 개에서 한 개로 변경하기</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/React%EC%97%90%EC%84%9C%EC%9D%98-DOM-%EC%9A%94%EC%86%8C-%EC%A0%91%EA%B7%BC-(useRef-vs-getElementById)-%E2%80%90-2024.11.07">[FE] React에서의 DOM 요소 접근 (useRef vs getElementById)</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B3%B5%ED%86%B5-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EA%B4%80%EB%A6%AC-%E2%80%90-2024.11.11">[FE] Outlet을 활용한 공통 레이아웃 관리</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/react-hooks%EA%B0%80-%ED%8A%B9%EC%A0%95-%EC%A1%B0%EA%B1%B4%EC%97%90%EC%84%9C-%EC%8B%A4%ED%96%89%EB%90%98%EB%A9%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-&-useQuery%EC%97%90-query-function-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EA%B0%80-undefined%EC%9D%BC-%EC%88%98%EB%8F%84-%EC%9E%88%EC%9D%84-%EB%95%8C-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EA%B2%B0%ED%95%A0%EA%B9%8C-%E2%80%90-2024.11.18">[FE] react hooks가 특정 조건에서 실행되면 안되는 이유 & useQuery에 query function 매개변수가 undefined일 수도 있을 때 어떻게 해결할까</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20">[FE] cross‐domain 로컬 환경에서 cookie로 인증 처리하기 with vite proxy</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/크롬-&-사파리-Composition">[FE] 크롬&사파리 Composition 차이</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/useEffect-의존성-배열">[FE] useEffect 의존성 배열</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Naver-Cloud-Platform-HTTPS-%EB%AC%B4%EC%9D%91%EB%8B%B5-%ED%98%84%EC%83%81">[BE] Naver Cloud Platform HTTPS 무응답 현상</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%99%80-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%90%98%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C">[BE] 한국투자 Open API와 웹소켓 연결이 되지 않던 문제</li>
+<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C">[BE] 한국투자 Open API 웹소켓 연결이 중단되는 문제</li>
+<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C">[BE] 같은 주식 주문이 동시에 여러 번 체결되는 문제</li>
+<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-Websocket-%EC%84%B8%EC%85%98%EC%9D%84-%EB%91%90-%EA%B0%9C%EC%97%90%EC%84%9C-%ED%95%9C-%EA%B0%9C%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0">[BE] 한국투자 Open API Websocket 세션을 두 개에서 한 개로 변경하기</li>
     </ul>
 <h1>❗ 규칙</h1>
   <ul>
