@@ -5,6 +5,7 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
     <li><a href="https://www.figma.com/design/U012lKQooAyClZQ8xAj1WA/JuGa?node-id=0-1&node-type=canvas&t=zcRJtXwQyk7QUiP7-0">Figma Link</li>
     <li><a href="https://www.erdcloud.com/d/yz2jGRjJHmWf95yys">ERD Cloud Link</li>
+  </ul>
 
 <h1>❗ 규칙</h1>
   <ul>
