@@ -1,3 +1,5 @@
+<h1><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki">♥️ JuGa ♥️</h1>
+
 <h1>📜 개발 일지</h1>
     <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">[FE] 프론트엔드 기술스택</li>
