@@ -67,7 +67,3 @@
 - Docker 컨테이너화
 - CI/CD 파이프라인 구축
 - 체계적인 문서화
-
-## 🏛️ 소프트웨어 아키텍처
-<img width="2336" alt="소프트웨어 아키텍처 3 0" src="https://github.com/user-attachments/assets/3f437890-3c52-4fcf-99bb-d75dce3a8907">
-
