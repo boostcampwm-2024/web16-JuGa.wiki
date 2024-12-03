@@ -34,7 +34,7 @@
   <details>
     <summary>기획</summary>
     <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">기획서</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</li>
     <li><a href="https://docs.google.com/spreadsheets/d/14Y7-3a4xdTTS6mjxsLEGuVyYd2M0Qm7I3DkDlAYE6yc/edit?gid=211076120#gid=211076120">프로덕트 백로그</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
     <li><a href="https://www.figma.com/design/U012lKQooAyClZQ8xAj1WA/JuGa?node-id=0-1&node-type=canvas&t=zcRJtXwQyk7QUiP7-0">Figma Link</li>
