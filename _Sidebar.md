@@ -8,6 +8,7 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Tanstack-Router에-대하여...">[FE] Tanstack Router에 대하여...</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">[FE] Intl(Internationalization) API</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">[BE] SSE vs Socket.io</li>
+<li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Redis%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90">[BE] Redis를 도입하게 된 계기 </li>
     </ul>
 
 <h1>⚠️ 트러블 슈팅</h1>
