@@ -13,6 +13,7 @@
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Nginx-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1%EC%9D%84-%ED%86%B5%ED%95%B4-%ED%95%9C%EA%B5%AD-%ED%88%AC%EC%9E%90-API-%EC%86%8C%EC%BC%93-%EC%A0%9C%ED%95%9C-%EA%B7%B9%EB%B3%B5">[BE] Nginx 로드밸런싱을 통해 한국 투자 API 소켓 제한 극복 </li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%A3%BC%EA%B0%80%EC%A7%80%EC%88%98-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95">[BE] 주가 지수 기능 개발 과정</li>
 <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%A7%A4%EC%88%98-%EB%B0%8F-%EB%A7%A4%EB%8F%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95">[BE] 매수 및 매도 기능 개발 과정</li>
+<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95">[BE] 실시간 자산 조회 기능 개발 과정</li>
     </ul>
 
 <h1>⚠️ 트러블 슈팅</h1>
