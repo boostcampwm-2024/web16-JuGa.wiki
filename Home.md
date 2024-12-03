@@ -136,10 +136,10 @@
     - 문제의 원인을 찾아보니 다른 로직에서 동일한 WebSocket 요청을 이미 하고 있어서 발생했던 문제였습니다.
     - 따라서 각 로직에 서로 영향을 끼치지 않게 하기 위해 [세션을 두 개로 분리해서 WebSocket 연결](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%99%80-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%90%98%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C)을 했습니다.
     - 위 방식으로 진행하던 중, 동일 로직에 대해 세션이
-- sse vs socket
-    - 양방향 통신이 필요없는 부분이라 SSE를 고려해봤음
-    - 근데 SSE 제약사항이 있었음(HTTP2 기준으로도 default 설정 시 100개 제한)
-    - 그래서 뭐 기존에 사용하던 socket.io 방식으로 다시 넘어감
+- 주식 상세 페이지에서 실시간으로 변동되는 값을 FE에 전달하기 위해 Socket.IO와 SSE 중 어떤 방식을 사용할지 고민하였습니다.
+    - 기존 코드에서는 Socket.IO를 사용하고 있었으나, 전체 코드에서 양방향 통신이 필요하지 않다는 점에서 SSE를 고려하였습니다.
+    - 그러나 HTTP/1.1 기준 크롬 브라우저에서는 최대 6개의 연결만, HTTP/2 기준으로는 기본적으로 100개의 연결만 지원되는 제한이 있었습니다.
+    - 또한, Nginx에서 추가 설정이 필요한 문제가 있어, 기존에 사용하던 [Socket.IO 방식을 다시 채택](https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io)하기로 결정하였습니다.
 - 매수매도
     - 한국 투자 증권의 웹소켓 자원은 하나의 계좌 당 41개로 제한되어 있었기 때문에, 모든 종목들에 대한 구독을 계속 유지하기에는 한계가 있다고 생각했습니다. 그래서, 체결이 완료되어 미체결 주문이 남아있지 않은 종목에 대해서는 한국 투자 증권과의 구독을 끊도록 구현해 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%A7%A4%EC%88%98-%EB%B0%8F-%EB%A7%A4%EB%8F%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)에서 보실 수 있습니다.
     - [한국 투자 증권과 백엔드 서버 사이의 연결이 끊어지는 문제](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)가 빈번하게 발생했습니다. PINGPONG 로직과 재연결 로직을 추가해 해결했습니다.
