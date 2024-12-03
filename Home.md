@@ -46,24 +46,121 @@
 <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
 <img src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white">
 
-## 🎯 기술적 목표
-#### Frontend
-- 실시간 상태 관리
-- 부드러운 UI/UX 구현
-  - 데이터 시각화
-  - Three.js 활용 (Optional)
-- 사용성 높은 페이지 구현
-- TypeScript 기반 안정성 확보
+## 🎯 기능 설명
+### 메인 페이지
+(메인 페이지 이미지)
 
-#### Backend
-- 실시간 데이터 처리 시스템
-- 대용량 데이터 처리
-- 성능 테스트
-- 보안
-- DB 쿼리 최적화 (Optional)
-- 로드 밸런싱
+**FE**
 
-#### Common
-- Docker 컨테이너화
-- CI/CD 파이프라인 구축
-- 체계적인 문서화
+- 주가 지수의 실시간 데이터를 위해 Socket.io를 이용해 실시간 데이터 제공.
+- 라이브러리 없이 차트를 구현하기 위해 우선 메인 페이지의 주가지수 차트를 구현.
+    - Canvas API에 대한 학습을 진행하고 바로 적용해볼 수 있었다.
+    - Canvas API 학습 내용 (링크)
+    - 라이브러리 없이 직접 구현한 이유(링크)
+- Top5 주식을 종목에 맞게 보기 위해 Nav를 생성했는데 사용자의 UX측면에서 Nav의 버튼의 Interaction이 필요해 보였다.
+    - 처음에는 각각의 버튼의 boarder를 넣어서 표시했다 하지만 부드러운 UI를 위해서는 애니메이션이 더 적합하다고 생각했다.
+    - 하지만 border를 이용할 경우 이동하는 애니메이션을 구현하기 어려웠다. 따라서 아래 표시선이 이동하는 슬라이딩 애니메이션을 구현하기 위해서는 표시선(막대선)을 위한 별도의 엘리먼트를 추가했다.
+    - 구현 과정 (링크)
+
+**BE**
+
+- 한국투자 Open API 요청에 필요한 Access Token을 싱글톤으로 관리할 필요성을 느꼈습니다.
+    - 필요한 부분을 나누어 개발하였기 때문에, 초기에는 각 서비스 로직별로 Access Token을 발급받아 사용하였습니다.
+    - 그러나 동일한 세션 내에서 Access Token 발급 제한 시간이 설정되어 있어, 발급 실패로 인한 에러가 자주 발생하였습니다.
+    - 이를 해결하기 위해 [Access Token을 싱글톤으로 관리하는 방식](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%97%90%EC%84%9C-access-token%EC%9D%84-%EB%B0%9C%EA%B8%89%EB%B0%9B%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)으로 변경하였습니다.
+    - 싱글톤 방식으로 관리하면서 한 세션에 대해 하나의 Access Token만 발급받고 이를 관리하게 되어, 기존에 발생하던 에러가 더 이상 발생하지 않게 되었습니다.
+- 주가지수 웹소켓
+    - 한국 투자 증권에서 주가 지수 차트와 관련된 실시간 웹소켓을 지원하지 않는 문제가 있었습니다. Cron을 통해 API를 주기적으로 호출하여 데이터를 가져온 뒤, 클라이언트로는 socket.io로 보내주는 방식으로 구현해 문제를 해결했습니다.
+    - 처음에는 한국 투자 증권과 백엔드 서버 사이의 연결 또한 socket.io 라이브러리를 활용해 구현하려고 했으나, 연결이 되지 않는 문제가 발생했습니다. 한국 투자 증권 내부적으로 socket.io가 아닌 웹소켓으로만 구현이 되어 있었기 때문에 ws 모듈을 사용해 해결했습니다.
+    - 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%A3%BC%EA%B0%80%EC%A7%80%EC%88%98-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에서 보실 수 있습니다.
+- 주식과 관련된 뉴스를 제공하기 위해 네이버 뉴스 API를 사용하여 뉴스 정보를 가져왔습니다.
+    - 네이버 뉴스 API의 일일 호출 횟수가 제한되어 있어, Cron을 활용하여 일정 주기마다 API를 호출하고 DB에 저장할 수 있도록 구현하였습니다.
+    - 실제로 FE에 데이터를 전달할 때는 DB에 저장된 값을 이용하여 전달할 수 있도록 처리하였습니다.
+
+### 검색
+![image](https://github.com/user-attachments/assets/16048a3d-9272-4935-b6db-f485e99325f8)
+
+
+**FE**
+
+- debounce를 이용하여 불필요한 검색 API 호출 제어.
+- 검색어에 맞게 highlight를 추가하여 UX 개선.
+- 일부 환경에서 한글 Composition 관련 오류 발생.
+    - 초기에는 Safari 브라우저의 이슈인 것을 판단하여 Chrome과 Safari의 한글 입력 차이를 조사.
+    - 자세한 내용은 링크 참고 (링크)
+
+**BE**
+
+- redis
+
+### 로그인
+로그인 이미지
+
+**FE**
+
+- vite proxy server
+    - 로컬에서 서버로 API를 요청할 때 쿠키가 자동으로 담기지 않는 문제가 있었습니다. 로컬 도메인과 서버 도메인이 달랐고 브라우저의 SOP(Same-Origin-Policy)에 따라 도메인이 다르면 쿠키가 전송되지 않는 것이었습니다.
+    - 이 문제를 vite에서 제공해주는 proxy server를 통해 해결할 수 있었습니다. 이를 통해 로컬에서도 원활하게 api 테스트 할 수 있는 환경을 구축해 개발 생산성을 높일 수 있었습니다.
+    - https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20
+- zustand를 활용한 로그인 상태 관리
+    - 전역 상태로 로그인 여부를 isLogin 변수로 저장합니다.
+    - 로그인이 성공했을 때 isLogin 변수를 true로 설정하고 로그아웃이 성공했을때 false로 설정합니다.
+    - 처음 페이지에 들어오거나 새로고침이 될 때는 전역상태 정보가 초기화되므로 `checkAuth`라는 쿠키를 활용해 로그인 여부를 판별하는 API를 활용해 isLogin 상태를 설정합니다.
+
+**BE**
+
+- kakao oAuth
+
+### 주식 상세 페이지
+(주식 상세 페이지 GIF)
+
+**FE**
+
+- chart
+    - 라이브러리 없이 하나의 Canvas를 이용해 전체 차트를 그리니 많은 문제들이 있었다.
+    - 주식 차트의 기능을 구현하기 위해서는 하나의 차트로는 힘들다고 생각했다.
+    - 예를 들어 높낮이 조절하는 기능을 위해서는 2개의 차트의 높이를 조절해야하는데 Canvas내에서 Interaction을 구현하는 것은 불가능에 가까웠다.
+    - 따라서 주식 차트 중 가장 많이 사용되는 TradingView 라이브러리를 분석했다.
+    - 결과적으로 차트를 5개의 Canvas로 분리하였고 **차트 높낮이 조절**, **마우스 위치에 따른 값 표기**, **이동 평균선 표시**, **차트 확대**, **시간대별 차트 보기 기능**을 구현했다.
+    - 라이브러리 없이 직접 구현한 이유 (링크)
+- Socket 갯수 제한으로 인한 구독 해지 요청
+    - 외부 API 제한으로 인해 Socket 이벤트 구독 해지 요청이 필요함.
+    - 따라서 useEffect의 return문을 이용해 구독 해지 API 요청을 보내는 방식으로 진행.
+    - 구현 과정에서 useQuery의 데이터가 로딩이 될 때마다 렌더링이 발생하며 return문이 실행되는 문제 발견.
+    - 따라서 useQuery를 부모 요소에서 진행하여 데이터를 전달하는 방식으로 useEffect의 return문이 실행되는 문제를 해결.
+- 매수 매도 제어?
+
+**BE**
+- 주식 상세페이지에서 사용할 한국투자 Open API WebSocket 연결이 필요했습니다.
+    - 한국투자 Open API WebSocket에 연결을 시도했을 때, 연결이 아예 되지 않거나 연결이 되어도 값이 하나도 전달되지 않는 문제가 발생했습니다.
+    - 문제의 원인을 찾아보니 다른 로직에서 동일한 WebSocket 요청을 이미 하고 있어서 발생했던 문제였습니다.
+    - 따라서 각 로직에 서로 영향을 끼치지 않게 하기 위해 [세션을 두 개로 분리해서 WebSocket 연결](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API%EC%99%80-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EB%90%98%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C)을 했습니다.
+    - 위 방식으로 진행하던 중, 동일 로직에 대해 세션이
+- sse vs socket
+    - 양방향 통신이 필요없는 부분이라 SSE를 고려해봤음
+    - 근데 SSE 제약사항이 있었음(HTTP2 기준으로도 default 설정 시 100개 제한)
+    - 그래서 뭐 기존에 사용하던 socket.io 방식으로 다시 넘어감
+- 매수매도
+    - 한국 투자 증권의 웹소켓 자원은 하나의 계좌 당 41개로 제한되어 있었기 때문에, 모든 종목들에 대한 구독을 계속 유지하기에는 한계가 있다고 생각했습니다. 그래서, 체결이 완료되어 미체결 주문이 남아있지 않은 종목에 대해서는 한국 투자 증권과의 구독을 끊도록 구현해 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%A7%A4%EC%88%98-%EB%B0%8F-%EB%A7%A4%EB%8F%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)에서 보실 수 있습니다.
+    - [한국 투자 증권과 백엔드 서버 사이의 연결이 끊어지는 문제](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)가 빈번하게 발생했습니다. PINGPONG 로직과 재연결 로직을 추가해 해결했습니다.
+    - 웹소켓 세션 관리를 위해 로드 밸런싱을 추가함에 따라, 같은 종목의 실시간 체결가가 여러 서버로 전송되어 [주문 체결이 중복으로 일어나는 현상](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)이 발생했습니다. lock을 활용해 해결했습니다.
+
+### (랭킹)
+
+**FE**
+
+**BE**
+
+- redis
+
+### (마이페이지 보유자산 이미지)
+
+**FE**
+
+**BE**
+
+- 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
+
+### (마이페이지 그외)
+
+**FE**
