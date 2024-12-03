@@ -30,15 +30,17 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%E2%98%98%EF%B8%8F-Git-Convention">깃 컨벤션</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%F0%9F%93%84-%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C">템플릿 모음</li>
   </ul>
-<h1>✏️ 기획</h1>
-  <ul>
+<h1>🗒️ 기록</h1>
+  <details>
+    <summary>기획</summary>
+    <ul>
     <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki">기획서</li>
     <li><a href="https://docs.google.com/spreadsheets/d/14Y7-3a4xdTTS6mjxsLEGuVyYd2M0Qm7I3DkDlAYE6yc/edit?gid=211076120#gid=211076120">프로덕트 백로그</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
     <li><a href="https://www.figma.com/design/U012lKQooAyClZQ8xAj1WA/JuGa?node-id=0-1&node-type=canvas&t=zcRJtXwQyk7QUiP7-0">Figma Link</li>
     <li><a href="https://www.erdcloud.com/d/yz2jGRjJHmWf95yys">ERD Cloud Link</li>
-  </ul>
-<h1>🗒️ 기록</h1>
+    </ul>
+  </details>
   <details>
     <summary>회의록</summary>
     <ul>
@@ -46,7 +48,6 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.29.%5D-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85">2024.10.29. 기획 미팅</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/%5B2024.10.30.%5D-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85">2024.10.30. 기획 미팅</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-boostproject/wiki/2024.10.31-%EA%B8%B0%ED%9A%8D-%EB%AF%B8%ED%8C%85">2024.10.31. 기획 미팅</li>
-    </ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B2024.11.04.%5D-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">2024.11.04. 주간 계획 수립</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-2024.11.05-%ED%9A%8C%EC%9D%98%EB%A1%9D">[BE] 2024.11.05. 회의록</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BFE%5D-2024.11.06-회의록">[FE] 2024.11.06. 회의록</li>
@@ -82,6 +83,16 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차 멘토링</li>
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">5주차 멘토링</li>
+  </ul>
+  </details>
+  <details>
+  <summary>그룹 회고</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2주차-회고">2주차 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">3주차 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">4주차 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">5주차 회고</li>
   </ul>
   </details>
 <h1>😲 개별 멘토링</h1>
@@ -121,14 +132,3 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5B%EA%B0%9C%EB%B3%84-%EB%A9%98%ED%86%A0%EB%A7%81%5D-2024.11.24">[개별 멘토링] 2024.11.24</li>
     </ul>
    </details>
-<h1>👨‍👩‍👧‍👦 그룹 회고</h1>
-  <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차 회고</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/2주차-회고">2주차 회고</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">3주차 회고</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">4주차 회고</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">5주차 회고</li>
-  </ul>
-
-
-
