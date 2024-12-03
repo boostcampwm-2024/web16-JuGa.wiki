@@ -5,8 +5,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Feature-List">Feature List</li>
     <li><a href="https://www.figma.com/design/U012lKQooAyClZQ8xAj1WA/JuGa?node-id=0-1&node-type=canvas&t=zcRJtXwQyk7QUiP7-0">Figma Link</li>
     <li><a href="https://www.erdcloud.com/d/yz2jGRjJHmWf95yys">ERD Cloud Link</li>
-    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">프론트엔드 기술스택</li>
-  </ul>
 
 <h1>❗ 규칙</h1>
   <ul>
@@ -100,6 +98,8 @@
   <details>
     <summary>FE</summary>
     <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">프론트엔드 기술스택</li>
+  </ul>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Canvas-API">Canvas API 사용방법</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/네비게이션-바-애니메이션">네비게이션 바 애니메이션 구현</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Socket.io">Socket.io 사용방법</li>
