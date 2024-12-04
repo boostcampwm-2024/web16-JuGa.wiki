@@ -6,11 +6,11 @@
   <h4>실시간 주식 데이터를 활용한 모의투자 경험을 통해 주식 투자에 대해 배울 수 있는 서비스</h4>
 </div>
 
-## 📈 개요
+# 📈 개요
 
 실제 주식 시장의 데이터를 실시간으로 활용하여 가상으로 투자 경험을 쌓을 수 있는 서비스이다. 사용자는 모의 자산을 활용해 주식을 거래하고, 투자 성과를 바탕으로 주식에 대해 재미있게 공부할 수 있다.
 
-## 🗂️ 기술 스택
+# 🗂️ 기술 스택
 ### Common
 <img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
 <img src="https://img.shields.io/badge/socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white">
@@ -46,8 +46,8 @@
 <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
 <img src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white">
 
-## 🎯 기능 설명
-### ✔️ 메인 페이지
+# 🎯 기능 설명
+## ✔️ 메인 페이지
 ![image](https://github.com/user-attachments/assets/f7243721-3a0b-41d8-9b16-cdaa308320bd)
 
 **FE**
@@ -77,7 +77,7 @@
     - 네이버 뉴스 API의 일일 호출 횟수가 제한되어 있어, Cron을 활용하여 일정 주기마다 API를 호출하고 DB에 저장할 수 있도록 구현하였습니다.
     - 실제로 FE에 데이터를 전달할 때는 DB에 저장된 값을 이용하여 전달할 수 있도록 처리하였습니다.
 
-### ✔️ 검색
+## ✔️ 검색
 ![image](https://github.com/user-attachments/assets/16048a3d-9272-4935-b6db-f485e99325f8)
 
 
@@ -93,7 +93,7 @@
 
 - redis
 
-### ✔️ 로그인
+## ✔️ 로그인
 ![login](https://github.com/user-attachments/assets/952898fd-19cc-4933-abba-397188322e3b)
 
 **FE**
@@ -110,7 +110,7 @@
 
 - kakao oAuth
 
-### ✔️ 주식 상세 페이지
+## ✔️ 주식 상세 페이지
 (주식 상세 페이지 GIF)
 
 **FE**
@@ -145,7 +145,7 @@
     - [한국 투자 증권과 백엔드 서버 사이의 연결이 끊어지는 문제](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)가 빈번하게 발생했습니다. PINGPONG 로직과 재연결 로직을 추가해 해결했습니다.
     - 웹소켓 세션 관리를 위해 로드 밸런싱을 추가함에 따라, 같은 종목의 실시간 체결가가 여러 서버로 전송되어 [주문 체결이 중복으로 일어나는 현상](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)이 발생했습니다. lock을 활용해 해결했습니다.
 
-### ✔️ 랭킹
+## ✔️ 랭킹
 
 **FE**
 
@@ -153,7 +153,7 @@
 
 - redis
 
-### ✔️ 보유 자산
+## ✔️ 보유 자산
 
 **FE**
 
@@ -161,6 +161,6 @@
 
 - 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
 
-### ✔️ 마이페이지
+## ✔️ 마이페이지
 
 **FE**
