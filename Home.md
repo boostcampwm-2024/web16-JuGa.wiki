@@ -90,11 +90,10 @@
 
 **FE**
 
-- debounce를 이용하여 불필요한 검색 API 호출 제어.
-- 검색어에 맞게 highlight를 추가하여 UX 개선.
-- 일부 환경에서 한글 Composition 관련 오류 발생.
-    - 초기에는 Safari 브라우저의 이슈인 것을 판단하여 Chrome과 Safari의 한글 입력 차이를 조사.
-    - 자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%81%AC%EB%A1%AC-&-%EC%82%AC%ED%8C%8C%EB%A6%AC-Composition) 참고
+- debounce를 이용하여 불필요한 검색 API 호출 제어하도록 했습니다.
+- 검색어에 맞게 highlight를 추가하여 UX 개선했습니다.
+- 일부 환경에서 한글 Composition 관련 오류 발생했습니다.
+    - 초기에는 Safari 브라우저에서만 발생한다고 판단하여 Safari 브라우저와 Chrome 브라우저의 한글 Composition 처리 방식 차이를 조사했습니다. (자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%81%AC%EB%A1%AC-&-%EC%82%AC%ED%8C%8C%EB%A6%AC-Composition) 참고)
 
 **BE**
 
@@ -127,17 +126,15 @@
 **FE**
 
 - chart
-    - 라이브러리 없이 하나의 Canvas를 이용해 전체 차트를 그리니 많은 문제들이 있었다.
-    - 주식 차트의 기능을 구현하기 위해서는 하나의 차트로는 힘들다고 생각했다.
-    - 예를 들어 높낮이 조절하는 기능을 위해서는 2개의 차트의 높이를 조절해야하는데 Canvas내에서 Interaction을 구현하는 것은 불가능에 가까웠다.
-    - 따라서 주식 차트 중 가장 많이 사용되는 TradingView 라이브러리를 분석했다.
-    - 결과적으로 차트를 5개의 Canvas로 분리하였고 **차트 높낮이 조절**, **마우스 위치에 따른 값 표기**, **이동 평균선 표시**, **차트 확대**, **시간대별 차트 보기 기능**을 구현했다.
-    - 라이브러리 없이 직접 구현한 이유 (링크)
+    - 라이브러리 없이 하나의 Canvas를 이용해 전체 차트를 그리니 많은 문제들이 있었습니다.
+    - 주식 차트의 기능을 구현하기 위해서는 하나의 차트로는 힘들다고 생각했습니다.
+    - 예를 들어 높낮이 조절하는 기능을 위해서는 2개의 차트의 높이를 조절해야하는데 Canvas내에서 Interaction을 구현하는 것은 어렵다고 판단했습니다.
+    - 문제를 해결하기 위해 주식 차트 중 가장 많이 사용되는 TradingView 라이브러리를 분석했고, 결과적으로 차트를 5개의 Canvas로 분리하였고 **차트 높낮이 조절**, **마우스 위치에 따른 값 표기**, **이동 평균선 표시**, **차트 확대**, **시간대별 차트 보기 기능**을 구현했습니다.
+    - [라이브러리 없이 직접 구현한 이유](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%97%86%EC%9D%B4-%EC%B0%A8%ED%8A%B8%EB%A5%BC-%EC%A7%81%EC%A0%91-%EA%B5%AC%ED%98%84%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - Socket 갯수 제한으로 인한 구독 해지 요청
-    - 외부 API 제한으로 인해 Socket 이벤트 구독 해지 요청이 필요함.
-    - 따라서 useEffect의 return문을 이용해 구독 해지 API 요청을 보내는 방식으로 진행.
-    - 구현 과정에서 useQuery의 데이터가 로딩이 될 때마다 렌더링이 발생하며 return문이 실행되는 문제 발견.
-    - 따라서 useQuery를 부모 요소에서 진행하여 데이터를 전달하는 방식으로 useEffect의 return문이 실행되는 문제를 해결.
+    - 외부 API 제한으로 인해 Socket 이벤트 구독 해지 요청이 필요했습니다.
+    - 따라서 useEffect의 return문을 이용해 구독 해지 API 요청을 보내는 방식으로 구현했습니다.
+    - 구현 과정에서 useQuery의 데이터가 로딩이 될 때마다 렌더링이 발생하며 return문이 실행되는 문제 발견하여 useQuery를 부모 요소에서 진행하여 데이터를 전달하는 방식으로 useEffect의 return문이 실행되는 문제를 해결했습니다.
 - 매수 매도 제어?
 
 **BE**
