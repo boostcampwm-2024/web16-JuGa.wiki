@@ -87,7 +87,7 @@
 - 검색어에 맞게 highlight를 추가하여 UX 개선.
 - 일부 환경에서 한글 Composition 관련 오류 발생.
     - 초기에는 Safari 브라우저의 이슈인 것을 판단하여 Chrome과 Safari의 한글 입력 차이를 조사.
-    - 자세한 내용은 링크 참고 (링크)
+    - 자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%81%AC%EB%A1%AC-&-%EC%82%AC%ED%8C%8C%EB%A6%AC-Composition) 참고
 
 **BE**
 
