@@ -146,6 +146,7 @@
     - 웹소켓 세션 관리를 위해 로드 밸런싱을 추가함에 따라, 같은 종목의 실시간 체결가가 여러 서버로 전송되어 [주문 체결이 중복으로 일어나는 현상](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)이 발생했습니다. lock을 활용해 해결했습니다.
 
 ## ✔️ 랭킹
+![image](https://github.com/user-attachments/assets/92975b8a-202e-4b6f-8ba3-91525a4ecaad)
 
 **FE**
 
@@ -154,6 +155,7 @@
 - redis
 
 ## ✔️ 보유 자산
+![image](https://github.com/user-attachments/assets/a8beecc3-9928-43f5-a694-15cca5b8747b)
 
 **FE**
 
