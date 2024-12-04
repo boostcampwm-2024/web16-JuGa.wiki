@@ -78,7 +78,7 @@
     - 실제로 FE에 데이터를 전달할 때는 DB에 저장된 값을 이용하여 전달할 수 있도록 처리하였습니다.
 
 ## ✔️ 검색
-![image](https://github.com/user-attachments/assets/16048a3d-9272-4935-b6db-f485e99325f8)
+![search](https://github.com/user-attachments/assets/d9555269-3dad-419b-8f8c-7a178cac9a9b)
 
 
 **FE**
