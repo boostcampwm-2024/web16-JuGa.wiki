@@ -1,3 +1,9 @@
+## 🧑🏻 작성자
+| ⚙️ Web BE | ⚙️ Web BE |
+| --- | --- |
+| <img src="https://github.com/uuuo3o.png" width="100"/> | <img src="https://github.com/sieunie.png" width="100"/> |
+| [김진](https://github.com/uuuo3o) | [이시은](https://github.com/sieunie) |
+
 ## 💣 문제 상황
 
 현재 한국투자 Open API에서 여러 개의 세션을 이용하기 위해 ip hash 기반 로드 밸런서를 이용 중이다.
@@ -32,7 +38,7 @@ FE - BE 사이의 연결에서 socket을 사용하는 것에서 착안한 아이
 
 특정 종목 코드를 pub할 때, 해당 종목에 대한 이벤트도 생성하는 것이다.
 
-**`socket.emit(’stock/${stockCode})`** 와 같은 형태로 이벤트를 생성한 후, 다른 서버에서 sub할 때 해당 이벤트를 **`socket.on(’stock/${stockCode})`** 코드를 통해 수신하는 방식이다.
+**`socket.emit(`stock/${stockCode}`)`** 와 같은 형태로 이벤트를 생성한 후, 다른 서버에서 sub할 때 해당 이벤트를 **`socket.on(`stock/${stockCode}`)`** 코드를 통해 수신하는 방식이다.
 
 그러나 우리는 이미 공유된 Redis를 사용 중이어서 굳이 서버 간의 통신에 WebSocket을 사용해야 하나싶은 부분이 있어서 다른 아이디어를 생각해보기로 했다.
 
