@@ -9,6 +9,7 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Socket.io">[FE] Socket.io 사용방법</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Tanstack-Router에-대하여...">[FE] Tanstack Router에 대하여...</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">[FE] Intl(Internationalization) API</li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/React-Suspense-적용">[FE] React Suspense 적용</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">[BE] SSE vs Socket.io</li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Redis%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90">[BE] Redis를 도입하게 된 계기 </li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-ACG-Rule%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-Secure-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84">[BE] ACG Rule을 활용한 Secure CI CD 파이프라인 구현 </li>
