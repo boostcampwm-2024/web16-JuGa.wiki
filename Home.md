@@ -140,7 +140,7 @@
     - 기존 코드에서는 Socket.IO를 사용하고 있었으나, 전체 코드에서 양방향 통신이 필요하지 않다는 점에서 SSE를 고려하였습니다.
     - 그러나 HTTP/1.1 기준 크롬 브라우저에서는 최대 6개의 연결만, HTTP/2 기준으로는 기본적으로 100개의 연결만 지원되는 제한이 있었습니다.
     - 또한, Nginx에서 추가 설정이 필요한 문제가 있어, 기존에 사용하던 [Socket.IO 방식을 다시 채택](https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io)하기로 결정하였습니다.
-- 매수매도
+- 주식 상세 페이지에서 진행되는 매수 및 매도 기능을 구현하기 위해 고민했습니다.
     - 한국 투자 증권의 웹소켓 자원은 하나의 계좌 당 41개로 제한되어 있었기 때문에, 모든 종목들에 대한 구독을 계속 유지하기에는 한계가 있다고 생각했습니다. 그래서, 체결이 완료되어 미체결 주문이 남아있지 않은 종목에 대해서는 한국 투자 증권과의 구독을 끊도록 구현해 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%A7%A4%EC%88%98-%EB%B0%8F-%EB%A7%A4%EB%8F%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)에서 보실 수 있습니다.
     - [한국 투자 증권과 백엔드 서버 사이의 연결이 끊어지는 문제](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%A4%91%EB%8B%A8%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)가 빈번하게 발생했습니다. PINGPONG 로직과 재연결 로직을 추가해 해결했습니다.
     - 웹소켓 세션 관리를 위해 로드 밸런싱을 추가함에 따라, 같은 종목의 실시간 체결가가 여러 서버로 전송되어 [주문 체결이 중복으로 일어나는 현상](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)이 발생했습니다. lock을 활용해 해결했습니다.
