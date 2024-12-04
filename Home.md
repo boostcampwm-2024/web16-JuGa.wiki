@@ -100,8 +100,7 @@
 
 - vite proxy server
     - 로컬에서 서버로 API를 요청할 때 쿠키가 자동으로 담기지 않는 문제가 있었습니다. 로컬 도메인과 서버 도메인이 달랐고 브라우저의 SOP(Same-Origin-Policy)에 따라 도메인이 다르면 쿠키가 전송되지 않는 것이었습니다.
-    - 이 문제를 vite에서 제공해주는 proxy server를 통해 해결할 수 있었습니다. 이를 통해 로컬에서도 원활하게 api 테스트 할 수 있는 환경을 구축해 개발 생산성을 높일 수 있었습니다.
-    - https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20
+    - 이 문제를 [vite에서 제공해주는 proxy server를 통해 해결](https://github.com/boostcampwm-2024/web16-JuGa/wiki/cross%E2%80%90domain-%EB%A1%9C%EC%BB%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-cookie%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0-with-vite-proxy-%E2%80%90-2024.11.20)할 수 있었습니다. 이를 통해 로컬에서도 원활하게 api 테스트 할 수 있는 환경을 구축해 개발 생산성을 높일 수 있었습니다.
 - zustand를 활용한 로그인 상태 관리
     - 전역 상태로 로그인 여부를 isLogin 변수로 저장합니다.
     - 로그인이 성공했을 때 isLogin 변수를 true로 설정하고 로그아웃이 성공했을때 false로 설정합니다.
