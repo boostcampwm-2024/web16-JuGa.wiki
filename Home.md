@@ -48,7 +48,7 @@
 
 # 🎯 기능 설명
 ## ✔️ 메인 페이지
-![image](https://github.com/user-attachments/assets/f7243721-3a0b-41d8-9b16-cdaa308320bd)
+![main](https://github.com/user-attachments/assets/ce214616-8f2a-4017-b9db-001c818d4cc0)
 
 **FE**
 
