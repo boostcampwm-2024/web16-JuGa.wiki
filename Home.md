@@ -48,7 +48,7 @@
 
 ## 🎯 기능 설명
 ### ✔️ 메인 페이지
-<img src="https://github.com/user-attachments/assets/f7243721-3a0b-41d8-9b16-cdaa308320bd" width="800">
+[image](https://github.com/user-attachments/assets/f7243721-3a0b-41d8-9b16-cdaa308320bd)
 
 **FE**
 
@@ -78,7 +78,7 @@
     - 실제로 FE에 데이터를 전달할 때는 DB에 저장된 값을 이용하여 전달할 수 있도록 처리하였습니다.
 
 ### ✔️ 검색
-<img src="https://github.com/user-attachments/assets/16048a3d-9272-4935-b6db-f485e99325f8" width="800">
+[image](https://github.com/user-attachments/assets/16048a3d-9272-4935-b6db-f485e99325f8)
 
 
 **FE**
