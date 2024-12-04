@@ -48,6 +48,8 @@
 
 # 🎯 기능 설명
 ## ✔️ 메인 페이지
+> 메인 페이지에서는 각종 주가 지수, 급상승 급하락 종목, 그리고 실시간 증권 뉴스를 확인할 수 있어요.
+
 ![main](https://github.com/user-attachments/assets/ce214616-8f2a-4017-b9db-001c818d4cc0)
 
 **FE**
@@ -78,6 +80,8 @@
     - 실제로 FE에 데이터를 전달할 때는 DB에 저장된 값을 이용하여 전달할 수 있도록 처리하였습니다.
 
 ## ✔️ 검색
+> 키워드를 포함한 종목에 대해 검색을 할 수 있어요. 더해서, 최근 검색 기록을 통해 사용자 경험을 개선하려 했어요.
+
 ![search](https://github.com/user-attachments/assets/d9555269-3dad-419b-8f8c-7a178cac9a9b)
 
 
@@ -94,6 +98,8 @@
 - redis
 
 ## ✔️ 로그인
+> 카카오 소셜 로그인을 지원하고 있어요. 간단한 테스트만을 원하시는 사용자를 위한 테스트 계정도 준비되어 있어요.
+
 ![login](https://github.com/user-attachments/assets/952898fd-19cc-4933-abba-397188322e3b)
 
 **FE**
@@ -111,6 +117,8 @@
 - kakao oAuth
 
 ## ✔️ 주식 상세 페이지
+> 주식 상세 페이지에서 특정 종목에 대한 차트와 실시간 체결가를 확인할 수 있어요. 로그인 된 사용자는 가상 머니로 거래도 가능해요.
+
 (주식 상세 페이지 GIF)
 
 **FE**
@@ -146,6 +154,8 @@
     - 웹소켓 세션 관리를 위해 로드 밸런싱을 추가함에 따라, 같은 종목의 실시간 체결가가 여러 서버로 전송되어 [주문 체결이 중복으로 일어나는 현상](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EA%B0%99%EC%9D%80-%EC%A3%BC%EC%8B%9D-%EC%A3%BC%EB%AC%B8%EC%9D%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B2%88-%EC%B2%B4%EA%B2%B0%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)이 발생했습니다. lock을 활용해 해결했습니다.
 
 ## ✔️ 랭킹
+> 데일리 수익률과 총 자산을 기준으로 상위 10명의 사용자의 순위 및 내 순위를 확인할 수 있어요. 
+
 ![image](https://github.com/user-attachments/assets/92975b8a-202e-4b6f-8ba3-91525a4ecaad)
 
 **FE**
@@ -155,6 +165,8 @@
 - redis
 
 ## ✔️ 보유 자산
+> 현재 내 보유 자산과 수익률을 확인할 수 있어요.
+
 ![image](https://github.com/user-attachments/assets/a8beecc3-9928-43f5-a694-15cca5b8747b)
 
 **FE**
@@ -164,6 +176,8 @@
 - 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
 
 ## ✔️ 마이페이지
+> 현재 대기 중인 주문과 즐겨찾기에 등록한 종목을 마이페이지에서 확인할 수 있어요.
+
 ![mypage](https://github.com/user-attachments/assets/cc2f367e-dd2d-4703-864a-cda95067e848)
 
 
