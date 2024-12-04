@@ -164,5 +164,7 @@
 - 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
 
 ## ✔️ 마이페이지
+![mypage](https://github.com/user-attachments/assets/cc2f367e-dd2d-4703-864a-cda95067e848)
+
 
 **FE**
