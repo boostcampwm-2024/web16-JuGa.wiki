@@ -94,7 +94,7 @@
 - redis
 
 ### ✔️ 로그인
-로그인 이미지
+![login](https://github.com/user-attachments/assets/952898fd-19cc-4933-abba-397188322e3b)
 
 **FE**
 
