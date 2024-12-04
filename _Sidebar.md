@@ -35,6 +35,7 @@
 <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-Websocket-%EC%84%B8%EC%85%98%EC%9D%84-%EB%91%90-%EA%B0%9C%EC%97%90%EC%84%9C-%ED%95%9C-%EA%B0%9C%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0">[BE] 한국투자 Open API Websocket 세션을 두 개에서 한 개로 변경하기</li>
 <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Nginx-%EB%A1%9C%EB%93%9C-%EB%B0%B8%EB%9F%B0%EC%8B%B1-%EC%A4%91-Socket-bad-Request-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%ED%98%84%EC%83%81%C2%A0">[BE] Nginx 로드 밸런싱 중 Socket bad Request 발생하는 현상</li>
 <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90-Open-API-%EC%84%B8%EC%85%98-%EA%B4%80%EB%A6%AC">[BE] redis를 이용한 한국투자 Open API 세션 관리</li>
+<li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%A7%A4%EC%88%98-%EB%A7%A4%EB%8F%84-%EC%B2%B4%EA%B2%B0-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%98%ED%95%B4-redis-pub-sub%EC%9D%B4-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C">[BE] 매수/매도 체결 로직에 의해 redis pub/sub이 정상적으로 동작하지 않는 문제</li>
     </ul>
 <h1>❗ 규칙</h1>
   <ul>
