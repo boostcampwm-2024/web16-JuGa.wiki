@@ -54,8 +54,8 @@
 
 **FE**
 
-- 주가 지수의 실시간 데이터를 위해 Socket.io를 이용해 실시간 데이터 제공.
-- 라이브러리 없이 차트를 구현하기 위해 우선 메인 페이지의 주가지수 차트를 구현.
+- 주가 지수의 실시간 데이터를 위해 Socket.io를 이용해 실시간 데이터 제공했습니다.
+- 라이브러리 없이 주가 지수 차트를 구현했습니다.
     - Canvas API에 대한 학습을 진행하고 바로 적용해볼 수 있었습니다.
     - [Canvas API 학습 내용](https://github.com/boostcampwm-2024/web16-JuGa/wiki/Canvas-API)
     - [라이브러리 없이 직접 구현한 이유](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%97%86%EC%9D%B4-%EC%B0%A8%ED%8A%B8%EB%A5%BC-%EC%A7%81%EC%A0%91-%EA%B5%AC%ED%98%84%ED%95%9C-%EC%9D%B4%EC%9C%A0)
