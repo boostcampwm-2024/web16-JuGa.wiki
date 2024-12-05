@@ -121,7 +121,7 @@
 ## ✔️ 주식 상세 페이지
 > 주식 상세 페이지에서 특정 종목에 대한 차트와 실시간 체결가를 확인할 수 있어요. 로그인 된 사용자는 가상 머니로 거래도 가능해요.
 
-(주식 상세 페이지 GIF)
+![detail1](https://github.com/user-attachments/assets/c7f1b39a-2bbb-4ada-a699-706be2b580ec)
 
 **FE**
 
@@ -176,7 +176,7 @@
 ## ✔️ 보유 자산
 > 현재 내 보유 자산과 수익률을 확인할 수 있어요.
 
-![image](https://github.com/user-attachments/assets/a8beecc3-9928-43f5-a694-15cca5b8747b)
+![myasset](https://github.com/user-attachments/assets/25fdce2a-eec0-4c0b-8454-9c347753dc7d)
 
 **FE**
 
