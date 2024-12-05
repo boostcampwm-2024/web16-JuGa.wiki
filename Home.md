@@ -176,8 +176,6 @@
 
 ![image](https://github.com/user-attachments/assets/ca453163-9ac0-448a-8c43-3a11dbbe81c5)
 
-**FE**
-
 **BE**
 
 - Redis Sorted Set을 활용한 실시간 랭킹
