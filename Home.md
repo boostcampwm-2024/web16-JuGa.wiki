@@ -176,22 +176,14 @@
 
 - redis
 
-## ✔️ 보유 자산
-> 현재 내 보유 자산과 수익률을 확인할 수 있어요.
-
-![myasset](https://github.com/user-attachments/assets/25fdce2a-eec0-4c0b-8454-9c347753dc7d)
-
-**FE**
-
-**BE**
-
-- 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
-
 ## ✔️ 마이페이지
-> 현재 대기 중인 주문과 즐겨찾기에 등록한 종목을 마이페이지에서 확인할 수 있어요.
+> 현재 내 보유 자산과 수익률을 실시간으로 확인할 수 있어요. 현재 대기 중인 주문과 즐겨찾기에 등록한 종목을 마이페이지에서 확인할 수 있어요.
 
-![mypage](https://github.com/user-attachments/assets/ee195057-b4db-44c5-bc9c-751f516ba7dc)
+![mypage3](https://github.com/user-attachments/assets/4ae9a5ce-489d-4999-a764-ebc173f5c7e3)
 
 **FE**
 - 마이페이지의 각 탭(보유자산현황, 주문요청현황, 즐겨찾기, 내정보)을 URL의 쿼리 매개변수로 관리하여 상태를 유지했습니다. React Router의 `searchParams`를 활용해 `?section=account`, `?section=order`, `?section=bookmark`, `?section=info`와 같은 방식으로 탭 상태를 설정했습니다.
 - 사용자가 탭을 클릭하면 URL의 `section` 값을 변경하여 현재 활성화된 탭 상태를 명시적으로 표시했습니다. 이렇게 하면 브라우저를 새로고침하거나 뒤로 가기/앞으로 가기를 눌러도 사용자가 이전에 보고 있던 탭 상태를 유지할 수 있습니다. 또한, 특정 탭 상태를 URL에 저장하기 때문에 해당 링크를 복사하거나 북마크로 저장하면 원하는 탭으로 바로 접근할 수 있습니다.
+
+**BE**
+- 사용자의 주식 자산은 보유 종목의 현재가에 따라 달라지기 때문에, 해당 부분을 실시간으로 구현할 때 고민이 있었습니다. 마이페이지 API를 조회하는 시점에서 DB를 업데이트해주고 업데이트된 결과를 반환하도록 구현해 문제를 일부 해결했습니다. 자세한 과정은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9E%90%EC%82%B0-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)에 기재되어 있습니다.
