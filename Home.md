@@ -165,7 +165,7 @@
 ## ✔️ 랭킹
 > 데일리 수익률과 총 자산을 기준으로 상위 10명의 사용자의 순위 및 내 순위를 확인할 수 있어요. 
 
-![image](https://github.com/user-attachments/assets/92975b8a-202e-4b6f-8ba3-91525a4ecaad)
+![image](https://github.com/user-attachments/assets/ca453163-9ac0-448a-8c43-3a11dbbe81c5)
 
 **FE**
 
@@ -187,8 +187,7 @@
 ## ✔️ 마이페이지
 > 현재 대기 중인 주문과 즐겨찾기에 등록한 종목을 마이페이지에서 확인할 수 있어요.
 
-![mypage](https://github.com/user-attachments/assets/cc2f367e-dd2d-4703-864a-cda95067e848)
-
+![mypage](https://github.com/user-attachments/assets/ee195057-b4db-44c5-bc9c-751f516ba7dc)
 
 **FE**
 - 마이페이지의 각 탭(보유자산현황, 주문요청현황, 즐겨찾기, 내정보)을 URL의 쿼리 매개변수로 관리하여 상태를 유지했습니다. React Router의 `searchParams`를 활용해 `?section=account`, `?section=order`, `?section=bookmark`, `?section=info`와 같은 방식으로 탭 상태를 설정했습니다.
