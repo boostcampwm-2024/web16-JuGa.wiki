@@ -11,6 +11,7 @@
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/Intl(Internationalization)-API">[FE] Intl(Internationalization) API</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/React-Suspense-적용">[FE] React Suspense 적용</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/한글-입력-방식의-유연성을-높인-검색-시스템-구현하기">[FE] 한글 입력 방식의 유연성을 높인 검색 시스템 구현하기 </li>
+      <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">[BE] 백엔드 기술 스택</li>
       <li><a href="https://github.com/boostcampwm-2024/web16-JuGa/wiki/SSE-vs-Socket.io">[BE] SSE vs Socket.io</li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-Redis%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%98%EA%B2%8C-%EB%90%9C-%EA%B3%84%EA%B8%B0">[BE] Redis를 도입하게 된 계기 </li>
 <li><a href= "https://github.com/boostcampwm-2024/web16-JuGa/wiki/%5BBE%5D-ACG-Rule%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-Secure-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84">[BE] ACG Rule을 활용한 Secure CI CD 파이프라인 구현 </li>
