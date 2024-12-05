@@ -96,7 +96,7 @@
     - 초기에는 Safari 브라우저에서만 발생한다고 판단하여 Safari 브라우저와 Chrome 브라우저의 한글 Composition 처리 방식 차이를 조사했습니다. (자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/%ED%81%AC%EB%A1%AC-&-%EC%82%AC%ED%8C%8C%EB%A6%AC-Composition) 참고)
     - 현재는 근본적인 해결은 불가능하다고 판단하여 Known Issue로 둔 후에 UI적으로 문제 없이 보이는 방향으로 수정한 
 - 사용자가 '**카카오**'를 '**zkzkdh**'라고 검색해도 가능하도록 만들었습니다.
-    - 2중 검색 쿼리를 넣어 빈배열일 경우 한글로 변환하여 쿼리를 요청하는 로직을 추가하여 구현했습니다. (자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/한글-입력-방식의-유연성을-높인-검색-시스템-구현하기) 참고)
+    - 빈배열일 경우 한글로 변환하여 쿼리를 요청하는 로직을 추가하여 구현했습니다. (자세한 내용은 [링크](https://github.com/boostcampwm-2024/web16-JuGa/wiki/한글-입력-방식의-유연성을-높인-검색-시스템-구현하기) 참고)
 
 **BE**
 
